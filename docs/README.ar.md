@@ -1,6 +1,15 @@
-# Ten Access Guard
+<a href="https://cernovale-studio-review.workspace-390700.chatgpt.site/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/cernovale-reverse.svg">
+    <img alt="Cernovale" src="brand/cernovale-primary.svg" width="240">
+  </picture>
+</a>
 
-الموقع الرسمي لشركة [تين (TEN)](https://ten-studio.workspace-390700.chatgpt.site).
+# Cernovale Access Guard
+
+الموقع الرسمي لشركة [Cernovale](https://cernovale-studio-review.workspace-390700.chatgpt.site/).
+
+يحتفظ المستودع والحزمة بالمعرف `ten-access-guard` للتوافق البرمجي، وتبقى حقوق المؤلف الأصلية وترخيص MIT كما هي. لا يمنح ترخيص البرمجيات إذنا باستخدام العلامة التجارية لشركة Cernovale.
 
 أداة صغيرة لاختبار **استمرار تركيز لوحة المفاتيح عند تغيّر واجهة الويب**. تحفظ
 نقطتي فحص، قبل الإجراء وبعده، وتبيّن في JSON الفرق بين التركيز المتوقع

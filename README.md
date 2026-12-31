@@ -1,6 +1,16 @@
-# Ten Access Guard
+<a href="https://cernovale-studio-review.workspace-390700.chatgpt.site/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/cernovale-reverse.svg">
+    <img alt="Cernovale" src="docs/brand/cernovale-primary.svg" width="240">
+  </picture>
+</a>
 
-Official [TEN company website](https://ten-studio.workspace-390700.chatgpt.site).
+# Cernovale Access Guard
+
+Official [Cernovale company website](https://cernovale-studio-review.workspace-390700.chatgpt.site/).
+
+The repository and package identifier `ten-access-guard` remain unchanged for compatibility.
+Original copyright and MIT software license are retained; the license does not grant use of Cernovale trademarks.
 
 **Keep keyboard focus when the DOM changes.** Compare the focused target and,
 when requested, the start, end and direction of a text selection at two explicit

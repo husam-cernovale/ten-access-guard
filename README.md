@@ -23,6 +23,16 @@ adds a small JSON receipt with the action label, expected and observed states,
 and the mismatched fields. It does not drive the browser or guess what should
 happen; keep your existing runner, actions and waiting strategy.
 
+## Live fixture preview
+
+![Actual RTL search fixture after refresh; the text input remains focused with a selected range and the Arabic update confirmation is visible.](docs/images/rtl-search-replace.png)
+
+*Genuine Chromium screenshot from the synthetic fixture, not a product mockup (Linux, Chromium 158.0.8127.0; 31 December 2026).*
+
+The programmatically captured receipt for `rtl-search-replace` confirmed the named focus target `query`, UTF-16 selection offsets **2–6**, direction **backward** before and after refresh, and zero mismatches. The deliberate broken control changed the direction to `forward` and was correctly rejected. The screenshot alone does not establish selection direction; the receipt does.
+
+Reproduce the behavior with [the fixture](fixtures/search.html) and [the portable test](tests/portable.mjs) via `npm run test:portable` (browser setup below).
+
 ## Use in your test
 
 Copy [`src/focus.mjs`](src/focus.mjs) with [the MIT license](LICENSE) into your
